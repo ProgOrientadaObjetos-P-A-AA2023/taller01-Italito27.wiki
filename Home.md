@@ -1,3 +1,3 @@
-Welcome to the taller01-Italito27 wiki!
+Pilares Fundamentales de la POO
 
-![](https://www.canva.com/design/DAFgAfZyz4A/tWRbinQc2KAbZJeReQItqQ/edit?utm_content=DAFgAfZyz4A&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+![Organizador gráfico Pilares fundamentales de Programación Orientada a Objetos](https://user-images.githubusercontent.com/116136588/233229142-076c909d-53cc-4976-bdf0-efbe07ac41d8.png)
